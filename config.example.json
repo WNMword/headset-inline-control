@@ -1,0 +1,22 @@
+{
+  "click_window_ms": 700,
+  "dedup_ms": 60,
+  "gestures": {
+    "1": "play_pause",
+    "2": "next",
+    "3": "prev"
+  },
+  "capture_keyboard": true,
+  "capture_hid": true,
+  "hid_system_acts": false,
+  "dispatch": "appcommand",
+  "player_process": "Spotify.exe",
+  "hotkeys": {
+    "next": "ctrl+alt+right",
+    "prev": "ctrl+alt+left",
+    "play_pause": "ctrl+alt+p",
+    "stop": "ctrl+alt+s"
+  },
+  "tray": true,
+  "log_events": true
+}

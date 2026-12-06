@@ -1,0 +1,9 @@
+# 运行产物
+logs/
+config.json
+
+__pycache__/
+*.py[cod]
+*.log
+.venv/
+venv/
